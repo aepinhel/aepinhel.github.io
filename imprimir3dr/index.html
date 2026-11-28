@@ -1,0 +1,306 @@
+ <!DOCTYPE html>
+
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Imprimir 3DR: um projeto de sustentabilidade, economia circular e impressão 3D do Agrupamento de Escolas de Pinhel, no âmbito do Erasmus GENIUS." name="description"/>
+<meta content="#123e3e" name="theme-color"/>
+<title>Imprimir_3DR | Erasmus GENIUS – AE Pinhel</title>
+<style>
+    :root { --ink:#173b3a; --text:#2a4541; --muted:#607773; --green:#237a60; --deep:#123f3c; --leaf:#c5eecf; --pale:#ecf7f1; --warm:#fffaf0; --amber:#f6ca73; --line:#dfebe4; --white:#fff; --shadow:0 18px 58px rgba(29,77,55,.07); --r:20px; }
+    * { box-sizing:border-box; } html {scroll-behavior:smooth; scroll-padding-top:104px} body { margin:0; color:var(--text); font-family:Inter,'Segoe UI',Arial,sans-serif; background: #fff; font-size:15px; line-height:1.64; } img{display:block;max-width:100%} a{color:inherit;text-decoration:none} button{font:inherit} :focus-visible{outline:3px solid #e9a93a;outline-offset:3px} .container{width:min(1160px,calc(100% - 48px));margin:0 auto;} .eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;font-weight:850;text-transform:uppercase;color:var(--green)} .eyebrow::before{content:"";display:block;width:19px;height:3px;border-radius:4px;background:#a3c46f} .section-heading{max-width:670px;margin-bottom:31px} h1,h2,h3,p{margin-top:0} h1,h2,h3{color:var(--ink);letter-spacing:-.038em;line-height:1.14} h1{font-size:clamp(43px,5.1vw,70px);margin:19px 0 22px;font-weight:860;} h2{font-size:clamp(30px,3.4vw,43px);margin:12px 0 15px;font-weight:830} h3{font-size:19px;font-weight:780;margin:0 0 9px} .section-heading p{max-width:630px;font-size:16px;color:var(--muted)} .pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #d6eadb;background:#f1fbf4;border-radius:100px;padding:7px 12px;color:#286c52;font-size:12px;font-weight:750;} .pill .dot{width:7px;height:7px;border-radius:50%;background:#5baa7a;box-shadow:0 0 0 3px #dceee1} .btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:48px;padding:11px 19px;border-radius:11px;font-size:14px;font-weight:800;white-space:nowrap;transition:transform .16s,background .16s,box-shadow .16s} .btn:hover{transform:translateY(-2px)} .btn-primary{background:var(--green);color:white;box-shadow:0 8px 20px rgba(35,122,96,.18)} .btn-primary:hover{background:#16664f} .btn-secondary{border:1px solid #d8e5dd;background:white;color:var(--ink)} .btn-secondary:hover{background:#f3faf4}.btn svg{width:16px;height:16px}
+    /* Cabeçalho */
+    .topline{background:#153e3b;color:#eaf6ee;text-align:center;font-size:11px;letter-spacing:.09em;padding:7px 18px;font-weight:700} .header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid rgba(219,232,224,.92);backdrop-filter:blur(15px)} .header-inner{display:flex;align-items:center;gap:26px;min-height:83px} .brand{display:flex;align-items:center;gap:14px;min-width:0} .school-logo{width:154px;height:auto;object-fit:contain} .brand-separator{height:40px;width:1px;background:#dfe8e2} .erasmus-logo{width:151px;height:57px;object-fit:contain} nav{display:flex;align-items:center;gap:28px;margin-left:auto} nav a{font-size:13px;font-weight:750;color:#4c625b;transition:color .2s} nav a:hover,nav a.active{color:var(--green)} .nav-cta{margin-left:4px}.menu-btn{display:none;cursor:pointer;border:1px solid #e2ece6;background:white;border-radius:9px;padding:9px;color:var(--deep)} .menu-btn svg{width:22px;height:22px}
+    /* Hero */
+    .hero{overflow:hidden;position:relative;padding:85px 0 95px;background:radial-gradient(ellipse 50% 75% at 84% 40%,#e1f4e9 0%,transparent 72%),linear-gradient(135deg,#fff 3%,#f9fcf9 90%)}.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#3c8c6815 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent 45%,black 100%);pointer-events:none}.hero-grid{position:relative;display:grid;grid-template-columns: 1fr 1fr;align-items:center;gap:50px}.hero .lead{font-size:18px;color:#5d7770;max-width:560px;line-height:1.7;margin-bottom:27px}.hero h1 span{color:var(--green)} .hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-note{display:flex;align-items:center;gap:8px;margin-top:28px;color:#759087;font-size:12px;font-weight:650}.hero-note svg{width:16px;height:16px;color:var(--green)}.hero-art{position:relative;min-height:460px;border-radius:29px;background:radial-gradient(circle at 68% 24%,#e0f8dc 0,transparent 42%),linear-gradient(140deg,#daf3df,#ebf9ed 53%,#d7efe4);border:1px solid #cee6d7;box-shadow:0 28px 70px #1d6b4c16;overflow:hidden;padding:30px;}.hero-art:before{content:"";position:absolute;width:330px;height:330px;border:1px dashed #87ba9d;border-radius:50%;right:-74px;top:-92px}.hero-art .art-caption{position:relative;z-index:2;display:flex;align-items:center;gap:9px;color:#396a57;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.art-flow{position:relative;z-index:2;display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;align-items:center;gap:4px;margin:76px 0 34px}.art-node{background:#fff;border:1px solid #d4eadb;border-radius:18px;height:160px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:11px;box-shadow:0 8px 20px #235a4613}.art-node img{width:101px;height:100px;object-fit:contain}.art-node span{font-size:11px;color:#54766b;font-weight:790}.art-arrow{display:flex;justify-content:center;color:#589b77;font-size:24px;font-weight:800}.art-bottom{position:relative;display:flex;align-items:center;justify-content:space-between;background:#194d43;color:#fff;border-radius:15px;padding:15px 17px;z-index:2}.art-bottom strong{font-size:13px}.art-bottom span{font-size:11px;color:#cbe7d8}.art-bottom svg{width:25px;height:25px;color:#d3edab}.floating{position:absolute;right:15px;top:76px;background:white;color:var(--green);padding:9px 12px;font-size:11px;font-weight:800;box-shadow:var(--shadow);border:1px solid #e2efe4;border-radius:11px;transform:rotate(4deg);z-index:3}
+    /* Páginas */
+    section{padding:91px 0}.section-white{background:#fff}.section-pale{background:#f5faf7}.three-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:0 7px 25px rgba(20,68,47,.025)}.card .card-icon{display:flex;justify-content:center;align-items:center;width:52px;height:52px;border-radius:14px;background:#e9f6ee;color:#378865;font-size:25px;margin-bottom:23px}.card .card-icon svg{width:26px;height:26px}.card p{color:#647d74;font-size:14px;margin:0;line-height:1.75}.goals-line{border-top:1px solid #e7eee9;margin-top:29px;padding-top:20px;color:#73887f;font-size:13px}.goals-line strong{color:var(--green)}
+    /* Fases */
+    .steps-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.step{position:relative;background:#fff;border:1px solid #e2eee5;border-radius:17px;padding:20px 14px 21px;text-align:center;min-height:243px}.step .no{position:absolute;top:14px;left:14px;font-size:11px;color:#79a58a;font-weight:850}.step img{width:98px;height:104px;object-fit:contain;margin:9px auto 11px}.step strong{display:block;color:#204d42;font-size:15px;margin-bottom:7px}.step p{font-size:12px;line-height:1.55;color:#75887f;margin:0}.step:not(:last-child):after{content:'›';position:absolute;right:-13px;top:92px;color:#62a17c;font-size:27px;font-weight:800;z-index:2}.info-note{display:flex;gap:11px;align-items:flex-start;padding:15px 18px;border:1px solid #e8ecdd;background:#fffdf6;border-radius:12px;margin-top:21px;color:#716f59;font-size:13px}.info-note svg{width:20px;height:20px;flex:0 0 auto;color:#ab8a32}
+    /* Atividades */
+    .activity-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}.activity-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.activity{display:grid;grid-template-columns:135px minmax(0,1fr);gap:21px;padding:23px;border:1px solid var(--line);border-radius:20px;background:#fff;min-height:205px}.activity-img{height:150px;background:#edf7f0;border-radius:15px;display:flex;align-items:center;justify-content:center}.activity-img img{width:110px;height:112px;object-fit:contain}.activity h3{font-size:18px;margin:10px 0 9px}.activity p{color:#71857c;font-size:13px;margin:0;line-height:1.66}.status{display:inline-flex;gap:6px;align-items:center;border-radius:30px;padding:5px 9px;font-size:10px;font-weight:850;letter-spacing:.03em;background:#f0f6f1;color:#447e61}.status.future{background:#fff5e6;color:#9a742f}.status.study{background:#eef4fb;color:#46718d}.status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+    /* Campanha */
+    .campaign{background:var(--deep);color:#fff;overflow:hidden;position:relative}.campaign:before{content:"";position:absolute;width:550px;height:550px;border:1px solid #ffffff20;border-radius:50%;right:-160px;top:-220px}.campaign:after{content:"";position:absolute;width:350px;height:350px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-150px}.campaign .eyebrow{color:#b6e9c7}.campaign h2{color:#fff;max-width:600px}.campaign p{color:#cde4da}.campaign-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;position:relative;align-items:center}.campaign-message{font-size:17px;max-width:615px}.campaign-message strong{color:#f7d67e}.schedule{background:#fff;color:#2e5347;border-radius:22px;padding:32px;box-shadow:0 22px 70px #071d1e30}.schedule .smallhead{font-size:11px;font-weight:850;color:var(--green);text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px}.schedule-row{display:flex;gap:13px;align-items:flex-start;padding:12px 0;border-top:1px solid #eaf0eb}.schedule-row svg{width:20px;height:20px;flex:0 0 auto;color:#2d9b6e;margin-top:1px}.schedule-row strong{font-size:15px;color:#22463d}.schedule-row span{display:block;color:#80928a;font-size:12px}.schedule .footnote{color:#889992;font-size:11px;line-height:1.6;border-top:1px solid #eaf0eb;padding-top:13px;margin-top:5px}.mini-bottles{display:flex;gap:12px;align-items:center;margin:21px 0 4px}.mini-bottles img{width:55px;height:60px;object-fit:contain;background:#ffffff17;border:1px solid #ffffff26;border-radius:12px;padding:7px}.mini-bottles .swap{font-size:25px;color:#bce0cb}.mini-bottles .tag-img{width:54px}
+    /* Impacto */
+    .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.metric{padding:25px;border:1px solid #e1ece3;background:#fff;border-radius:18px}.metric .figure{display:block;margin:9px 0 8px;font-size:29px;line-height:1.2;font-weight:850;letter-spacing:-.035em;color:#2a805f}.metric label{font-size:13px;font-weight:780;color:#345b4e}.metric .detail{font-size:11px;color:#96a59d;margin-top:8px}.metric .metric-top{color:#7eaa91;display:flex;align-items:center;justify-content:space-between;font-size:11px;font-weight:800}.metric svg{width:20px;height:20px}.impact-bottom{margin-top:23px;background:#e9f4ee;border-radius:13px;padding:16px 21px;font-size:13px;color:#54806b}.impact-bottom strong{color:#266b52}
+    /* Galeria */
+    .gallery-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:21px}.gallery-main{border:1px dashed #bcd9c7;border-radius:22px;min-height:256px;background:linear-gradient(125deg,#f3faf4,#e5f4e9);padding:32px;display:flex;align-items:center;justify-content:space-between;gap:10px}.gallery-main h3{font-size:26px}.gallery-main p{max-width:390px;color:#758f80}.gallery-main img{width:130px;height:145px;object-fit:contain}.gallery-side{padding:31px;background:#f6f9f5;border:1px solid #e5ede5;border-radius:22px}.gallery-side h3{font-size:18px}.gallery-side p{color:#74877d;font-size:13px}.gallery-tags{display:flex;flex-wrap:wrap;gap:7px}.gallery-tags span{font-size:11px;background:white;border:1px solid #dde9e0;padding:7px 9px;border-radius:8px;color:#477561;font-weight:700}
+    /* Equipa + footer */
+    .team{background:#fff}.team-banner{display:grid;grid-template-columns:1.4fr .6fr;gap:35px;align-items:center;border:1px solid #dfece5;background:#f6faf7;border-radius:24px;padding:36px}.team h2{margin:9px 0 12px}.team p{color:#6d8378;max-width:700px;margin:0}.team-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.team-tags span{background:#fff;color:#41765d;border:1px solid #dfebe2;padding:8px 12px;border-radius:8px;font-size:12px;font-weight:750}.team-graphic{height:185px;background:#e1f3e5;border-radius:20px;display:flex;justify-content:center;align-items:center;gap:7px}.team-graphic img{height:110px;width:110px;object-fit:contain}.footer{background:#123c39;color:#d1e8dd;padding:35px 0 19px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.footer-brand strong{font-size:16px;color:#fff}.footer-brand p{font-size:12px;color:#a6c6b6;margin:5px 0}.footer img{width:122px;height:auto;object-fit:contain;background:white;border-radius:8px;padding:5px}.footer .foot-logos{display:flex;align-items:center;gap:12px}.footer .foot-logos img:nth-child(2){width:150px;height:55px;object-fit:contain}.foot-bottom{border-top:1px solid #ffffff20;padding-top:16px;margin-top:24px;color:#9dbdaf;font-size:11px;display:flex;justify-content:space-between;gap:12px}
+    @media(max-width:1080px){.school-logo{width:123px}.erasmus-logo{width:132px}nav{gap:17px}nav a{font-size:12px}.hero-grid{gap:26px}.activity{grid-template-columns:110px 1fr;gap:15px}.activity-img{height:140px}} 
+    @media(max-width:820px){.container{width:min(100% - 32px,720px)}.header-inner{min-height:73px}.school-logo{width:132px}.erasmus-logo{width:135px}.brand-separator{height:35px} .menu-btn{display:flex;margin-left:auto}nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;border-bottom:1px solid #dcece1;box-shadow:0 25px 40px #163d3018;padding:20px 23px;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{font-size:14px;padding:12px 4px}nav .btn{margin-top:9px} .hero{padding:65px 0 70px}.hero-grid{grid-template-columns:1fr}.hero-art{max-width:620px;width:100%;min-height:385px;margin:14px auto 0}.art-flow{margin:45px 0 27px}.three-cards{grid-template-columns:1fr 1fr}.steps-grid{grid-template-columns:repeat(3,1fr)}.step:nth-child(3):after{display:none}.activity-grid{grid-template-columns:1fr}.campaign-grid{grid-template-columns:1fr;gap:25px}.metrics{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:1fr}.team-banner{grid-template-columns:1fr}.team-graphic{height:145px}} 
+    @media(max-width:540px){.topline{font-size:9px;letter-spacing:.035em}.school-logo{width:105px}.erasmus-logo{width:108px;height:48px}.brand{gap:8px}.brand-separator{height:30px}.hero{padding:48px 0 56px}.hero h1{font-size:clamp(40px,11vw,51px)}.hero .lead{font-size:15px}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%}.hero-art{min-height:330px;padding:19px}.floating{right:11px;top:55px;font-size:9px}.art-caption{font-size:10px!important}.art-flow{margin:42px 0 27px;grid-template-columns:1fr 15px 1fr 15px 1fr}.art-node{height:135px;border-radius:13px}.art-node img{width:73px;height:80px}.art-node span{font-size:9px}.art-arrow{font-size:17px}.art-bottom{padding:12px}.art-bottom strong{font-size:11px}.art-bottom span{font-size:10px}section{padding:63px 0}.three-cards{grid-template-columns:1fr}.card{padding:23px}.steps-grid{grid-template-columns:repeat(2,1fr)}.step:nth-child(3):after{display:block}.step:nth-child(2):after,.step:nth-child(4):after{display:none}.step{min-height:220px}.activity{grid-template-columns:95px 1fr;gap:12px;padding:14px;min-height:170px}.activity-img{height:115px}.activity-img img{width:90px;height:96px}.activity h3{font-size:16px}.activity p{font-size:12px}.metrics{grid-template-columns:1fr 1fr;gap:10px}.metric{padding:15px}.metric label{font-size:11px}.metric .figure{font-size:22px}.schedule{padding:23px}.gallery-main{padding:21px;min-height:210px}.gallery-main h3{font-size:20px}.gallery-main img{width:95px}.team-banner{padding:23px}.footer-inner{align-items:flex-start;flex-direction:column}.foot-bottom{flex-direction:column}} 
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+    /* Actualizações: identificação do website, cartaz e equipa */
+    .top-brandline{display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left}
+    .site-wordmark{font-size:14px;letter-spacing:.025em;font-weight:850;color:#fff;white-space:nowrap}
+    .top-subline{font-size:10px;letter-spacing:.085em;color:#d5ebe0;font-weight:650}
+    .brand-name{font-size:17px;font-weight:850;color:var(--deep);letter-spacing:-.025em;white-space:nowrap}
+    .header-inner{gap:18px}.brand{gap:10px} nav{gap:20px}
+    .featured-poster{padding:67px 0 73px;background:#fff}
+    .featured-card{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:47px;align-items:center;border-radius:28px;padding:29px 50px 29px 29px;background:linear-gradient(120deg,#f3fbf3,#fffdf3);border:1px solid #e2eee4;box-shadow:0 16px 45px rgba(18,70,49,.05)}
+    .featured-visual{display:block;max-width:345px;width:100%;margin:auto;position:relative;transition:transform .2s}
+    .featured-visual:hover{transform:translateY(-4px)}
+    .featured-visual img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:17px;box-shadow:0 16px 39px #144c3528;border:1px solid #daeadf}
+    .featured-copy h2{max-width:610px}.featured-copy p{font-size:16px;color:#637c70;max-width:565px;margin-bottom:22px}
+    .featured-info{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:23px}
+    .featured-info span{background:#fff;border:1px solid #e2ece3;border-radius:9px;padding:8px 11px;font-size:12px;color:#326751;font-weight:760}
+    .featured-actions{display:flex;flex-wrap:wrap;gap:11px}
+    .people-grid{display:grid;grid-template-columns:.85fr 1.3fr;gap:22px;margin-top:24px}
+    .people-panel{background:#fff;border:1px solid #dfece5;border-radius:18px;padding:26px}
+    .people-panel h3{font-size:19px;margin-bottom:17px}
+    .people-list{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+    .people-list li{padding:0 0 13px;border-bottom:1px solid #eef3ef;color:#294d41;font-size:15px;font-weight:740}
+    .people-list li:last-child{border-bottom:0;padding-bottom:0}
+    .people-list small{display:block;font-size:11px;color:#799184;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:1px}
+    .people-students{display:grid;grid-template-columns:1fr 1fr;column-gap:23px;row-gap:14px}
+    .privacy-note{color:#84948a;font-size:12px;margin-top:13px}
+    @media(max-width:1150px){.brand-name{display:none}}
+    @media(max-width:820px){.top-subline{display:none}.top-brandline{justify-content:center}.featured-card{grid-template-columns:1fr 1fr;gap:23px;padding:24px}.featured-visual{max-width:270px}.people-grid{grid-template-columns:1fr}}
+    @media(max-width:540px){.site-wordmark{font-size:13px}.featured-poster{padding:45px 0 54px}.featured-card{grid-template-columns:1fr;padding:20px;gap:20px}.featured-visual{max-width:240px}.featured-copy h2{font-size:30px}.featured-copy p{font-size:14px}.featured-actions{flex-direction:column}.featured-actions .btn{width:100%}.people-students{grid-template-columns:1fr}.people-panel{padding:22px}}
+
+
+    /* Identidade do projeto na área principal */
+    .project-identity{margin-bottom:18px;max-width:540px}
+    .project-logo{display:block;width:100%;height:auto;object-fit:contain}
+    .project-team{margin:9px 0 0;color:var(--deep);font-weight:800;font-size:18px;letter-spacing:.025em}
+    .hero-copy h1{margin-top:14px}
+    @media(max-width:540px){.project-identity{max-width:100%}.project-team{font-size:16px}}
+  
+/* Atualização novembro 2026: fotografias, documentos e galerias */
+.hero-copy h1{font-size:clamp(32px,3.6vw,54px);margin:18px 0 18px}
+.art-node img{width:100%;height:100px;object-fit:cover;border-radius:12px 12px 5px 5px}
+.art-node{padding:6px;gap:8px;overflow:hidden}
+.art-node span{line-height:1.3}
+.section-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.activity-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn-small{font-size:12px;min-height:35px;padding:8px 12px;white-space:normal;text-align:center}
+.activity-img{overflow:hidden}.activity-img img{width:100%;height:100%;object-fit:cover;border-radius:13px}
+.featured-actions button,.section-actions button{cursor:pointer}
+.gallery-viewer[hidden]{display:none!important}
+.gallery-viewer{position:fixed;inset:0;z-index:1000;display:flex;justify-content:center;align-items:center;background:rgba(5,22,19,.94);padding:20px}
+.gallery-panel{width:min(1100px,100%);max-height:96vh;display:flex;flex-direction:column;gap:10px}
+.gallery-bar{display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:14px;font-weight:750}
+.gallery-close{color:#fff;background:#ffffff20;border:1px solid #ffffff55;cursor:pointer;border-radius:9px;width:42px;height:42px;font-size:20px}
+.gallery-stage{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;gap:12px;align-items:center;justify-items:center;min-height:0}
+.gallery-stage img{object-fit:contain;max-height:calc(96vh - 130px);max-width:100%;width:auto;height:auto;border-radius:9px}
+.gallery-arrow{height:55px;width:42px;color:#fff;background:#ffffff25;border:1px solid #ffffff40;border-radius:9px;cursor:pointer;font-size:36px;line-height:1}
+.gallery-arrow:hover,.gallery-close:hover{background:#ffffff40}
+.gallery-hint{text-align:center;color:#cbded7;font-size:12px;margin:0}
+body.gallery-open{overflow:hidden}
+@media(max-width:540px){.hero-copy h1{font-size:33px}.art-node img{height:76px}.gallery-viewer{padding:8px}.gallery-stage{grid-template-columns:29px minmax(0,1fr) 29px;gap:3px}.gallery-arrow{width:29px;height:45px;font-size:28px}.gallery-hint{font-size:10px}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></symbol>
+<symbol id="i-leaf" viewbox="0 0 24 24"><path d="M20 4c-10 0-16 5-16 12 0 3 2 4 4 4 7 0 12-6 12-16Z" fill="none" stroke="currentColor" stroke-width="1.8"></path><path d="M4 20c3-5 7-9 12-12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></symbol>
+<symbol id="i-calendar" viewbox="0 0 24 24"><rect fill="none" height="16" rx="2" stroke="currentColor" stroke-width="2" width="18" x="3" y="5"></rect><path d="M7 3v4m10-4v4M3 10h18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></symbol>
+<symbol id="i-clock" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="9" stroke="currentColor" stroke-width="2"></circle><path d="M12 7v6l4 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></symbol>
+<symbol id="i-pin" viewbox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="12" cy="10" fill="none" r="2.5" stroke="currentColor" stroke-width="2"></circle></symbol>
+<symbol id="i-info" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="9" stroke="currentColor" stroke-width="1.8"></circle><path d="M12 11v6m0-10v.4" stroke="currentColor" stroke-linecap="round" stroke-width="2.2"></path></symbol>
+<symbol id="i-bars" viewbox="0 0 24 24"><path d="M4 19V12m6 7V5m6 14v-9m5 9V8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"></path></symbol>
+<symbol id="i-heart" viewbox="0 0 24 24"><path d="M20.5 8.2c0 4.6-8.5 10.5-8.5 10.5S3.5 12.8 3.5 8.2a4.4 4.4 0 0 1 8.5-1.2 4.4 4.4 0 0 1 8.5 1.2Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path></symbol>
+<symbol id="i-light" viewbox="0 0 24 24"><path d="M8 16c0-2-4-4-4-8a8 8 0 0 1 16 0c0 4-4 6-4 8H8Zm1 3h6m-5 3h4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></symbol>
+<symbol id="i-recycle" viewbox="0 0 24 24"><path d="m9 4 3-2 2 4m-2-4 4 7H6M4 12l-2 3 4 2m-4-2h9l-4 6m9-3 4 1 1-4m-1 4-5-8 7 1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></symbol>
+</svg>
+<div class="topline"><div class="container top-brandline"><a class="site-wordmark" href="#inicio">Imprimir_3DR</a><span class="top-subline">UM PROJETO DE SUSTENTABILIDADE · AE PINHEL · ERASMUS GENIUS</span></div></div>
+<header class="header" id="topo">
+<div class="container header-inner">
+<a aria-label="Voltar ao início do Imprimir 3DR" class="brand" href="#inicio">
+<img alt="Agrupamento de Escolas de Pinhel" class="school-logo" src="imagens/logo-aepinhel.png"/>
+<span class="brand-name">Imprimir_3DR</span>
+<span aria-hidden="true" class="brand-separator"></span>
+<img alt="Erasmus GENIUS" class="erasmus-logo" src="imagens/logo-erasmus-genius.png"/>
+</a>
+<button aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu" class="menu-btn" id="menuToggle" type="button"><svg><use href="#i-menu"></use></svg></button>
+<nav aria-label="Navegação principal" id="mainNav">
+<a href="#projeto">O projeto</a><a href="#cartaz">Campanha</a><a href="#processo">Como funciona</a><a href="#atividades">Atividades</a><a href="#resultados">Resultados</a><a href="#equipa">Equipa</a>
+<a class="btn btn-primary nav-cta" href="#recolha">Participa <svg><use href="#i-arrow"></use></svg></a>
+</nav>
+</div>
+</header>
+<main>
+<section class="hero" id="inicio">
+<div class="container hero-grid">
+<div class="hero-copy">
+<div class="project-identity">
+<img alt="Imprimir 3DR — Transformar resíduos em criatividade" class="project-logo" height="682" src="imagens/logotipo-imprimir-3dr.png" width="2048"/>
+<p class="project-team">Equipa: AEPINHEL ECO 2</p>
+</div>
+<h1><span>Transforma resíduos</span> em criatividade.</h1>
+<p class="lead">Queremos dar uma nova vida às garrafas de plástico. Com sustentabilidade, tecnologia e impressão 3D, procuramos criar soluções úteis para a nossa escola.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#projeto">Descobrir o projeto <svg><use href="#i-arrow"></use></svg></a><a class="btn btn-secondary" href="#atividades">Ver as atividades</a></div>
+<div class="hero-note"><svg><use href="#i-leaf"></use></svg> Aprender, experimentar e partilhar com a comunidade</div>
+</div>
+<div aria-label="Esquema ilustrado de uma garrafa que se transforma em filamento e depois num porta-chaves impresso em 3D" class="hero-art" role="img">
+<div class="art-caption"><svg style="width:16px;height:16px"><use href="#i-recycle"></use></svg> Do resíduo à possibilidade</div>
+<div class="floating">A investigar e desenvolver</div>
+<div class="art-flow"><div class="art-node"><img alt="" src="imagens/garrafa-real.jpg"/><span>Garrafa</span></div><span class="art-arrow">›</span><div class="art-node"><img alt="" src="imagens/filamento-real.jpg"/><span>Filamento</span></div><span class="art-arrow">›</span><div class="art-node"><img alt="" src="imagens/objeto-3d-real.jpg"/><span>Objeto 3D</span></div></div>
+<div class="art-bottom"><div><strong>Menos desperdício. Mais ideias.</strong><br/><span>Um percurso de aprendizagem e investigação.</span></div><svg><use href="#i-leaf"></use></svg></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="cartaz-title" class="featured-poster" id="cartaz">
+<div class="container"><div class="featured-card">
+<a aria-label="Abrir o cartaz completo da campanha de recolha" class="featured-visual" href="imagens/cartaz-campanha.png" rel="noopener" target="_blank">
+<img alt="Cartaz da campanha Imprimir 3DR: entrega cinco garrafas e recebe um porta-chaves personalizado" loading="lazy" src="imagens/cartaz-campanha.png"/>
+</a>
+<div class="featured-copy"><div class="eyebrow">Campanha em destaque</div><h2 id="cartaz-title">Traz 5 garrafas.<br/>Ajuda a criar algo novo.</h2>
+<p>Estamos a mobilizar a comunidade escolar para recolher garrafas de plástico de água ou refrigerantes, vazias e limpas, para as atividades educativas do projeto.</p>
+<div class="featured-info"><span>Quartas, quintas e sextas</span><span>12h40–13h30</span><span>Sala LED</span></div>
+<div class="featured-actions"><a class="btn btn-primary" href="imagens/cartaz-campanha.png" rel="noopener" target="_blank">Ver cartaz completo <svg><use href="#i-arrow"></use></svg></a><a class="btn btn-secondary" href="#recolha">Como participar</a><button aria-label="Cartaz partilhado" class="btn btn-secondary" data-gallery="cartazes" type="button">Cartaz partilhado</button></div>
+</div>
+</div></div>
+</section>
+<section class="section-white" id="projeto">
+<div class="container">
+<div class="section-heading"><div class="eyebrow">O nosso projeto</div><h2>Pequenas escolhas.<br/>Grandes possibilidades.</h2><p>No Plano de Ação Local, juntamos educação ambiental, criatividade e tecnologia para encontrar formas de reutilizar materiais e responder a necessidades da escola.</p></div>
+<div class="three-cards">
+<article class="card"><div class="card-icon"><svg><use href="#i-leaf"></use></svg></div><h3>Cuidar do ambiente</h3><p>Sensibilizar para a separação dos resíduos, a redução da poluição por plásticos e a importância de reutilizar materiais.</p></article>
+<article class="card"><div class="card-icon"><svg><use href="#i-light"></use></svg></div><h3>Aprender fazendo</h3><p>Envolver alunos de diferentes ciclos na investigação, modelação 3D, experimentação e resolução de problemas reais.</p></article>
+<article class="card"><div class="card-icon"><svg><use href="#i-heart"></use></svg></div><h3>Criar peças úteis</h3><p>Explorar a produção de suportes, materiais didáticos e peças não críticas para reparar ou melhorar objetos da escola.</p></article>
+</div>
+<div class="goals-line"><strong>Objetivo central:</strong> investigar a transformação de garrafas de plástico em filamento para impressão 3D e avaliar os seus resultados.</div><div class="section-actions"><a class="btn btn-primary" href="documentos/Projeto%20Imprimir%203DR.pdf" rel="noopener" target="_blank">Consultar o projeto completo (PDF) ↗</a><a class="btn btn-primary" href="https://www.canva.com/design/DAHapWdhBOM/Ohh4CSzx7gb-G_F7HnFDTQ/view?utm_content=DAHapWdhBOM&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=uniquelinks&amp;utlId=h3129dc69bb" rel="noopener noreferrer" target="_blank">Apresentação Pública ↗</a></div>
+</div>
+</section>
+<section class="section-pale" id="processo">
+<div class="container">
+<div class="section-heading"><div class="eyebrow">A ideia em 5 etapas</div><h2>Como queremos transformar uma garrafa?</h2><p>Da recolha à criação de um novo objeto — um processo que a equipa vai estudar e testar.</p></div>
+<div class="steps-grid">
+<div class="step"><span class="no">01</span><img alt="" src="imagens/garrafa-etapa.png"/><strong>Recolher</strong><p>Juntar garrafas de água ou refrigerantes.</p></div>
+<div class="step"><span class="no">02</span><img alt="" src="imagens/fase-01.png"/><strong>Preparar</strong><p>Selecionar, limpar e preparar o plástico.</p></div>
+<div class="step"><span class="no">03</span><img alt="" src="imagens/filamento-etapa.png"/><strong>Transformar</strong><p>Investigar como produzir filamento.</p></div>
+<div class="step"><span class="no">04</span><img alt="" src="imagens/fase-02.png"/><strong>Modelar</strong><p>Desenhar peças em 3D no computador.</p></div>
+<div class="step"><span class="no">05</span><img alt="" src="imagens/fase-03.png"/><strong>Imprimir</strong><p>Testar a produção de objetos úteis.</p></div>
+</div>
+<div class="info-note"><svg><use href="#i-info"></use></svg><span><strong>Projeto em desenvolvimento:</strong> este esquema representa o processo pretendido. A produção de filamento reciclado será sujeita a investigação e testes; não é apresentada como um resultado já alcançado.</span></div><div class="section-actions"><button aria-label="Triturador de plásticos" class="btn btn-primary" data-gallery="trituradora" type="button">Triturador de plásticos</button></div>
+</div>
+</section>
+<section class="section-white" id="atividades">
+<div class="container">
+<div class="section-heading activity-head"><div><div class="eyebrow">Acontece na escola</div><h2>Atividades e iniciativas</h2><p>Da sensibilização ambiental aos futuros testes de impressão, queremos envolver toda a comunidade educativa.</p></div></div>
+<div class="activity-grid" id="activitiesContainer"></div>
+</div>
+</section>
+<section class="campaign" id="recolha">
+<div class="container campaign-grid">
+<div><div class="eyebrow">Campanha de recolha</div><h2>5 garrafas.<br/>1 porta-chaves personalizado.</h2><p class="campaign-message">Entrega <strong>5 garrafas de plástico de água ou refrigerantes</strong>, vazias e limpas, e participa na nossa campanha de recolha. Como lembrança, propomos imprimir-te um porta-chaves personalizado em 3D.</p>
+<div class="mini-bottles"><img alt="Garrafa de plástico" src="imagens/garrafa-etapa.png"/><span class="swap">+</span><span class="swap">5×</span><span class="swap">→</span><img alt="Porta-chaves impresso em 3D" class="tag-img" src="imagens/impressao-etapa.png"/></div><div class="section-actions"><button aria-label="Ver fotografias da recolha" class="btn btn-secondary" data-gallery="recolha" type="button">Ver fotografias da recolha</button></div>
+</div>
+<aside aria-label="Informações de recolha" class="schedule"><div class="smallhead">Onde e quando entregar?</div>
+<div class="schedule-row"><svg><use href="#i-calendar"></use></svg><div><strong>Quartas, quintas e sextas</strong><span>Dias de recolha</span></div></div>
+<div class="schedule-row"><svg><use href="#i-clock"></use></svg><div><strong>12h40 – 13h30</strong><span>Horário</span></div></div>
+<div class="schedule-row"><svg><use href="#i-pin"></use></svg><div><strong>Sala LED</strong><span>Agrupamento de Escolas de Pinhel</span></div></div>
+<p class="footnote">As garrafas destinam-se a atividades educativas de sustentabilidade, não à obtenção de reembolsos através das máquinas do programa Volta. Os porta-chaves não são apresentados como fabricados com as garrafas recolhidas.</p>
+</aside>
+</div>
+</section>
+<section class="section-pale" id="resultados">
+<div class="container">
+<div class="section-heading"><div class="eyebrow">Acompanhar o impacto</div><h2>Resultados que queremos medir</h2><p>Este espaço será atualizado com números reais à medida que as atividades avancem. Sem resultados inventados.</p></div>
+<div class="metrics" id="metricsContainer"></div>
+<div class="impact-bottom"><strong>Também queremos analisar</strong> o consumo energético, o material aproveitado e a possibilidade de reduzir custos de impressão e reparar objetos da escola.</div><div class="section-actions"><button aria-label="Impressões já feitas" class="btn btn-primary" data-gallery="impressoes" type="button">Impressões já feitas</button></div>
+</div>
+</section>
+<section class="section-white" id="criacoes">
+<div class="container"><div class="section-heading"><div class="eyebrow">Do desenho ao objeto</div><h2>As nossas criações</h2><p>Um espaço reservado aos trabalhos produzidos e, futuramente, aos modelos 3D que poderão ser partilhados com outras escolas.</p></div>
+<div class="gallery-grid"><div class="gallery-main"><div><span class="pill">Trabalhos realizados</span><h3 style="margin-top:18px">Os primeiros objetos já ganharam forma.</h3><p>Consulta as fotografias das peças e do processo de impressão na galeria de resultados.</p><button aria-label="Ver impressões já feitas" class="btn btn-secondary" data-gallery="impressoes" type="button">Ver impressões já feitas</button></div><img alt="Ilustração de um componente para impressão 3D" src="imagens/fase-02.png"/></div><div class="gallery-side"><h3>O que queremos criar?</h3><p>Objetos simples, úteis e pensados para necessidades concretas da escola.</p><div class="gallery-tags"><span>Materiais didáticos</span><span>Suportes</span><span>Robótica</span><span>Reparação</span><span>Modelos STL</span></div></div></div>
+</div>
+</section>
+<section class="team" id="equipa">
+<div class="container">
+<div class="section-heading"><div class="eyebrow">Equipa AEPinhel – 3DR</div><h2>Uma equipa, muitas ideias.</h2><p>Professores e alunos de diferentes ciclos trabalham em conjunto na sensibilização ambiental, investigação, modelação e divulgação do projeto.</p></div>
+<div class="people-grid">
+<div class="people-panel"><h3>Professores</h3><ul class="people-list">
+<li>Nuno Monteirinho</li><li>Nuno Martins</li>
+</ul></div>
+<div class="people-panel"><h3>Alunos</h3><ul class="people-list people-students">
+<li><small>1.º ciclo</small>Luís Daniel M. Pinheiro</li>
+<li><small>2.º ciclo · 6.º C</small>Clara Mariano</li>
+<li><small>3.º ciclo · 8.º A</small>Santiago Marques</li>
+<li><small>3.º ciclo · 8.º B</small>Adriana Grilo</li>
+<li><small>Ensino secundário · 11.º E</small>Fábio Matias</li>
+</ul></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer"><div class="container"><div class="footer-inner"><div class="footer-brand"><strong>Imprimir_3DR</strong><p>Transforma resíduos em criatividade.</p><p>Projeto Erasmus GENIUS · Agrupamento de Escolas de Pinhel</p></div><div class="foot-logos"><img alt="Agrupamento de Escolas de Pinhel" src="imagens/logo-aepinhel.png"/><img alt="Erasmus GENIUS" src="imagens/logo-erasmus-genius.png"/></div></div><div class="foot-bottom"><span>Protótipo inicial do website · Conteúdo sujeito a atualização pela equipa</span><a href="#topo">Voltar ao início ↑</a></div></div></footer>
+<div aria-label="Galeria de fotografias" aria-modal="true" class="gallery-viewer" hidden="" id="galleryViewer" role="dialog"><div class="gallery-panel"><div class="gallery-bar"><span aria-live="polite" id="galleryNumber"></span><button aria-label="Fechar galeria" class="gallery-close" id="galleryClose" type="button">✕</button></div><div class="gallery-stage"><button aria-label="Fotografia anterior" class="gallery-arrow" id="galleryPrev" type="button">‹</button><img alt="" id="galleryImage"/><button aria-label="Fotografia seguinte" class="gallery-arrow" id="galleryNext" type="button">›</button></div><p class="gallery-hint">Usa as setas do teclado para navegar · Esc para fechar</p></div></div><script>
+    // ===== ÁREA DE EDIÇÃO SIMPLES =====
+    // Para atualizar o website, altere os títulos, descrições, estados e indicadores abaixo.
+    const content = {
+      activities: [
+        { title:'Campanha de recolha de garrafas', text:'Participação da comunidade escolar através da entrega de garrafas para as atividades educativas do projeto.', status:'Em curso', type:'', image:'imagens/1 - garrafas recolhidas.jpg', gallery:'recolha' },
+        { title:'Sensibilização no 1.º ciclo', text:'Sessão de sensibilização realizada com alunos do 1.º ciclo sobre reciclagem e impressão 3D.', status:'Realizada', type:'', image:'imagens/1 acao 1 ciclo.jpg', gallery:'sensibilizacao', pdf:'documentos/Imprimir_3DR_Erasmus_GENIUS_3ano.pdf' },
+        { title:'Investigação sobre filamento PET', text:'Estudo de processos e equipamentos para transformar garrafas em material destinado à impressão 3D.', status:'Em estudo', type:'study', image:'imagens/filamento.jpg' },
+        { title:'Modelação 3D e Impressão', text:'Modelação, preparação e impressão de porta-chaves personalizados, da criação digital ao objeto físico.', status:'Em realização', type:'', image:'imagens/8 - imprimir portachaves personalizado.jpg', gallery:'modelacao' }
+      ],
+      metrics: [
+        {label:'Garrafas recolhidas',detail:'Contagem a iniciar', icon:'i-recycle'},
+        {label:'Plástico aproveitado',detail:'Quantidade em kg',icon:'i-leaf'},
+        {label:'Filamento produzido',detail:'Quantidade em gramas',icon:'i-bars'},
+        {label:'Objetos criados / reparados',detail:'Registo a iniciar',icon:'i-heart'}
+      ]
+    };
+    function safeText(value) {return String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');}
+    document.getElementById('activitiesContainer').innerHTML=content.activities.map(a=>`<article class="activity"><div class="activity-img"><img src="${safeText(a.image)}" alt="" loading="lazy"></div><div><span class="status ${safeText(a.type)}">${safeText(a.status)}</span><h3>${safeText(a.title)}</h3><p>${safeText(a.text)}</p><div class="activity-actions">${a.gallery?`<button class="btn btn-secondary btn-small" type="button" data-gallery="${safeText(a.gallery)}">Ver galeria de fotografias</button>`:''}${a.pdf?`<a class="btn btn-secondary btn-small" target="_blank" rel="noopener" href="${safeText(a.pdf)}">Ver apresentação (PDF) ↗</a>`:''}</div></div></article>`).join('');
+    document.getElementById('metricsContainer').innerHTML=content.metrics.map(m=>`<div class="metric"><div class="metric-top">A APURAR <svg><use href="#${safeText(m.icon)}"/></svg></div><span class="figure">—</span><label>${safeText(m.label)}</label><div class="detail">${safeText(m.detail)}</div></div>`).join('');
+    const btn=document.getElementById('menuToggle');const nav=document.getElementById('mainNav');btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Fechar menu':'Abrir menu')});nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Abrir menu')}));
+  
+    // Galerias de fotografias — imagens carregadas da pasta imagens/
+    const galleries = {"recolha": [{"src": "imagens/1%20-%20garrafas%20recolhidas.jpg", "alt": "Fotografia 1 de 3 — recolha"}, {"src": "imagens/2%20-%20garrafas%20recolhidas.jpg", "alt": "Fotografia 2 de 3 — recolha"}, {"src": "imagens/3%20-%20garrafas%20recolhidas.jpg", "alt": "Fotografia 3 de 3 — recolha"}], "sensibilizacao": [{"src": "imagens/1%20acao%201%20ciclo.jpg", "alt": "Fotografia 1 de 4 — sensibilizacao"}, {"src": "imagens/2%20acao%201%20ciclo.jpg", "alt": "Fotografia 2 de 4 — sensibilizacao"}, {"src": "imagens/3%20acao%201%20ciclo.jpg", "alt": "Fotografia 3 de 4 — sensibilizacao"}, {"src": "imagens/4%20acao%201%20ciclo.jpg", "alt": "Fotografia 4 de 4 — sensibilizacao"}], "modelacao": [{"src": "imagens/4%20-%20modela%C3%A7%C3%A3o%20do%20portachaves.jpg", "alt": "Fotografia 1 de 7 — modelacao"}, {"src": "imagens/5%20-%20modela%C3%A7%C3%A3o%20do%20portachaves.jpg", "alt": "Fotografia 2 de 7 — modelacao"}, {"src": "imagens/5%20-%20prepara%C3%A7%C3%A3o%20para%20imprimir.jpg", "alt": "Fotografia 3 de 7 — modelacao"}, {"src": "imagens/5%20-%20slicing.jpg", "alt": "Fotografia 4 de 7 — modelacao"}, {"src": "imagens/6%20-%20imprimir%20portachaves%20personalizado.jpg", "alt": "Fotografia 5 de 7 — modelacao"}, {"src": "imagens/7%20-%20imprimir%20portachaves%20personalizado.jpg", "alt": "Fotografia 6 de 7 — modelacao"}, {"src": "imagens/8%20-%20imprimir%20portachaves%20personalizado.jpg", "alt": "Fotografia 7 de 7 — modelacao"}], "trituradora": [{"src": "imagens/1%20trituradora.jpg", "alt": "Fotografia 1 de 4 — trituradora"}, {"src": "imagens/2%20trituradora.jpg", "alt": "Fotografia 2 de 4 — trituradora"}, {"src": "imagens/3%20trituradora.jpg", "alt": "Fotografia 3 de 4 — trituradora"}, {"src": "imagens/4%20trituradora.jpg", "alt": "Fotografia 4 de 4 — trituradora"}], "impressoes": [{"src": "imagens/1%20impressoes.jpg", "alt": "Fotografia 1 de 6 — impressoes"}, {"src": "imagens/2%20impressoes.jpg", "alt": "Fotografia 2 de 6 — impressoes"}, {"src": "imagens/3%20impressoes.jpg", "alt": "Fotografia 3 de 6 — impressoes"}, {"src": "imagens/4%20impressoes.jpg", "alt": "Fotografia 4 de 6 — impressoes"}, {"src": "imagens/5%20impressoes.jpg", "alt": "Fotografia 5 de 6 — impressoes"}, {"src": "imagens/6%20impressoes.jpg", "alt": "Fotografia 6 de 6 — impressoes"}], "cartazes": [{"src": "imagens/1%20cartaz.jpg", "alt": "Fotografia 1 de 2 — cartazes"}, {"src": "imagens/2%20cartaz.jpg", "alt": "Fotografia 2 de 2 — cartazes"}]};
+    const viewer = document.getElementById('galleryViewer');
+    const galleryImage = document.getElementById('galleryImage');
+    const galleryNumber = document.getElementById('galleryNumber');
+    let currentGallery = [], currentIndex = 0, previousFocus = null;
+    function showPhoto(index) {
+      if (!currentGallery.length) return;
+      currentIndex = (index + currentGallery.length) % currentGallery.length;
+      const item = currentGallery[currentIndex];
+      galleryImage.src = item.src;
+      galleryImage.alt = item.alt;
+      galleryNumber.textContent = `${currentIndex+1} / ${currentGallery.length}`;
+    }
+    function openGallery(key) {
+      currentGallery = galleries[key] || [];
+      if (!currentGallery.length) return;
+      previousFocus = document.activeElement;
+      showPhoto(0);
+      viewer.hidden = false;
+      document.body.classList.add('gallery-open');
+      document.getElementById('galleryClose').focus();
+    }
+    function closeGallery() {
+      viewer.hidden = true;
+      document.body.classList.remove('gallery-open');
+      galleryImage.removeAttribute('src');
+      if(previousFocus) previousFocus.focus();
+    }
+    document.addEventListener('click', e => {
+      const trigger = e.target.closest('[data-gallery]');
+      if(trigger) openGallery(trigger.dataset.gallery);
+    });
+    document.getElementById('galleryClose').addEventListener('click', closeGallery);
+    document.getElementById('galleryPrev').addEventListener('click', () => showPhoto(currentIndex-1));
+    document.getElementById('galleryNext').addEventListener('click', () => showPhoto(currentIndex+1));
+    viewer.addEventListener('click', e => {if(e.target === viewer) closeGallery();});
+    document.addEventListener('keydown', e => {
+      if(viewer.hidden)return;
+      if(e.key==='Escape')closeGallery();
+      if(e.key==='ArrowLeft')showPhoto(currentIndex-1);
+      if(e.key==='ArrowRight')showPhoto(currentIndex+1);
+      if(e.key==='Tab') {
+        const focusables=[...viewer.querySelectorAll('button')];
+        const at=focusables.indexOf(document.activeElement);
+        if(e.shiftKey&&at===0){focusables.at(-1).focus();e.preventDefault();}
+        else if(!e.shiftKey&&at===focusables.length-1){focusables[0].focus();e.preventDefault();}
+      }
+    });
+</script>
+</body>
+</html>
