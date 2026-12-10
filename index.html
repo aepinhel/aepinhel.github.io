@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
@@ -6,6 +6,12 @@
   <meta name="description" content="Projetos e iniciativas desenvolvidos no Agrupamento de Escolas de Pinhel no ano letivo 2026-2027.">
   <title>Projetos 2026-2027 | Agrupamento de Escolas de Pinhel</title>
   <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .card-erasmus { --accent: var(--magenta); }
+    @media (min-width: 901px) {
+      .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -37,14 +43,23 @@
           </div>
         </a>
 
-        <button class="project-card card-3d" type="button" data-modal="modal-3d">
+        <a class="project-card card-3d" href="https://framevr.io/cidadania-11de">
           <div class="card-icon" aria-hidden="true">🏫</div>
           <div class="card-content">
             <h3>Salas de aula 3D</h3>
-            <p>Projeto dedicado à criação e exploração de espaços educativos em três dimensões.</p>
-            <span class="card-action">Ver informação <span aria-hidden="true">→</span></span>
+            <p>Exploração de espaços educativos virtuais em três dimensões, desenvolvidos pelos alunos da turma 11.º DE no projeto de Cidadania e Desenvolvimento.</p>
+            <span class="card-action">Aceder ao projeto <span aria-hidden="true">→</span></span>
           </div>
-        </button>
+        </a>
+
+        <a class="project-card card-erasmus" href="https://aepinhel.github.io/imprimir3dr/">
+          <div class="card-icon" aria-hidden="true">♻️</div>
+          <div class="card-content">
+            <h3>Imprimir_3DR – Erasmus GENIUS</h3>
+            <p>Projeto de sustentabilidade e economia circular dedicado à reciclagem de garrafas de plástico para a produção de filamento para impressão 3D.</p>
+            <span class="card-action">Aceder ao projeto <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
 
         <button class="project-card card-contactos" type="button" data-modal="modal-contactos">
           <div class="card-icon" aria-hidden="true">✉️</div>
@@ -61,17 +76,6 @@
   <footer class="site-footer">
     <p>Agrupamento de Escolas de Pinhel · Projetos 2026-2027</p>
   </footer>
-
-  <div class="modal" id="modal-3d" role="dialog" aria-modal="true" aria-labelledby="modal-3d-title" hidden>
-    <div class="modal-backdrop" data-close-modal></div>
-    <div class="modal-panel" role="document">
-      <button class="modal-close" type="button" aria-label="Fechar" data-close-modal>×</button>
-      <div class="modal-icon" aria-hidden="true">🏗️</div>
-      <h2 id="modal-3d-title">Salas de aula 3D</h2>
-      <p class="construction-note">Em construção</p>
-      <p>Esta área será disponibilizada brevemente.</p>
-    </div>
-  </div>
 
   <div class="modal" id="modal-contactos" role="dialog" aria-modal="true" aria-labelledby="modal-contactos-title" hidden>
     <div class="modal-backdrop" data-close-modal></div>
